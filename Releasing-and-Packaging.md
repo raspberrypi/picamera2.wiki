@@ -32,5 +32,5 @@ password = pypi-AgENdG...
 1. Build: `python setup.py sdist bdist_wheel` (you may need to pip install wheel first)
 1. Test the build: `python3 -m twine check dist/*`
 1. Upload to PyPI Test: `python3 -m twine upload --repository testpypi dist/*`
-1. Check the package at the URL supplied
+1. Check the package at the URL supplied (`pip3 install --index-url https://test.pypi.org/simple/ picamera2`)
 1. Upload to PyPI: `python3 -m twine upload dist/*`
